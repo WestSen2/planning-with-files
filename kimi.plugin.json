@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "planning-with-files",
+  "version": "0.1.0",
+  "description": "Run complex tasks with persistent task_plan.md, findings.md, and progress.md files for recovery, decisions, and error logging.",
+  "keywords": [
+    "task planning",
+    "persistent notes",
+    "progress tracking",
+    "recovery",
+    "Markdown"
+  ],
+  "author": "Ahmad Adi; Kimi port by WestSen2",
+  "license": "MIT",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Planning with Files",
+    "shortDescription": "Persist complex task plans, findings, and progress in files",
+    "longDescription": "Organize multi-step work through a small set of persistent Markdown files. Record the plan, findings, progress, decisions, and errors so work can resume after interruptions without relying on conversation memory alone.",
+    "developerName": "Ahmad Adi; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/OthmanAdi/planning-with-files/tree/master/skills/planning-with-files",
+    "iconUrl": "",
+    "category": "PRODUCTIVITY",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Plan this complex task with persistent plan, findings, and progress files so I can resume it later.",
+      "Resume the existing file-based task plan and bring the progress log up to date."
+    ],
+    "skillOverrides": {
+      "planning-with-files": {
+        "displayName": "Planning with Files",
+        "description": "Persist complex task plans, findings, and progress in files"
+      }
+    }
+  },
+  "skills": "./skills/"
+}

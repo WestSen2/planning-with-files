@@ -1,0 +1,16 @@
+{
+  "displayName": "文件化任务规划",
+  "shortDescription": "用文件持久保存复杂任务的计划、发现和进展",
+  "longDescription": "通过少量持久化 Markdown 文件组织多步骤工作，记录计划、发现、进展、决策和错误，让任务在中断后也能恢复，而不只依赖对话记忆。",
+  "developerName": "Ahmad Adi；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "用持久化的计划、发现和进展文件规划这项复杂任务，方便我以后继续。",
+    "恢复现有的文件化任务计划，并更新进展记录。"
+  ],
+  "skillOverrides": {
+    "planning-with-files": {
+      "displayName": "文件化任务规划",
+      "description": "用文件持久保存复杂任务的计划、发现和进展"
+    }
+  }
+}
