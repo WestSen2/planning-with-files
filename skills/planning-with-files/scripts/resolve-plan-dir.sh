@@ -164,8 +164,8 @@ canonicalize() {
     return 1
 }
 
-# Containment guard (security A1.3): a resolved plan dir must canonicalize to
-# a path under the project root (the CWD the script runs from). A symlink inside
+# Containment guard (security A1.3): a resolved plan dir must canonicalize to a
+# path under the project root (the CWD the script runs from). A symlink inside
 # a valid slug dir pointing at /etc or outside the workspace would otherwise let
 # the hooks hash and inject an arbitrary file. On any violation we return 1 so
 # the caller treats the candidate as unresolved and falls back safely.

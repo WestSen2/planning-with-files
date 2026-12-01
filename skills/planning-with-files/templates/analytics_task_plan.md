@@ -58,7 +58,7 @@ Use only `pending`, `in_progress`, or `complete` for each status.
 
 ## Hypotheses
 
-Record analytical choices, including tests, filters, exclusions, and their rationale.
+Record the questions under investigation as testable hypotheses.
 
 1. [Hypothesis to test]
 2. [Hypothesis to test]
