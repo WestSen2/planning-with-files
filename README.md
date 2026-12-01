@@ -30,7 +30,7 @@ Keep `skills/planning-with-files/` in this plugin or copy it into a project-owne
 export KIMI_SKILL_DIR="/absolute/path/to/planning-with-files"
 ```
 
-This portable route does not depend on a global install path. If your Kimi project is configured to discover `.kimi/skills/`, you can place the directory there as `.kimi/skills/planning-with-files/`.
+This portable route does not depend on a global install path. For portable user installation, copy the directory to `~/.agents/skills/planning-with-files/`. For project installation, use `.kimi-code/skills/planning-with-files/` or `.agents/skills/planning-with-files/`.
 
 Invoke `/skill:planning-with-files`, or ask Kimi to plan or resume a complex task with persistent planning files.
 
